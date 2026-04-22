@@ -46,6 +46,7 @@ nav {
   align-items: center;
   font-weight: 500;
   border-left: 1px solid #51505028;
+  font-size: 16px;
 }
 
 .nav-item::before {
@@ -70,7 +71,6 @@ nav {
   text-decoration: none;
   background-color: chocolate;
   color: white;
-  padding: 0 20px;
   width: auto;
   height: 100%;
   display: flex;
@@ -81,6 +81,7 @@ nav {
   min-width: 180px;
   padding: 0 20px;
   flex-shrink: 0;
+  font-size: 16px;
 }
 
 .nav-link::before {
@@ -321,7 +322,7 @@ nav {
 }
 .about-left h1 {
   margin-top: 20px;
-  font-size: 50px;
+  font-size: 54px;
   font-family: "Instrument Serif", serif;
   font-weight: 400;
   line-height: 1.4;
@@ -337,6 +338,8 @@ nav {
   color: #3882ac;
   border-bottom: 2px solid #3882ac;
   font-size: 14px;
+  font-weight: 600px;
+    font-family: "Urbanist", sans-serif;
 
 }
 .about-start {
@@ -420,7 +423,6 @@ nav {
   font-weight: 400;
   font-family: "Instrument Serif", serif;
   color: #5381a9;
-  margin-top: 10px;
   max-width: 180px;
   margin: 0 auto;
   line-height: 1.2;
@@ -467,7 +469,7 @@ nav {
   padding-left: 80px;
 }
 .library-start h3 {
-  font-size: 40px;
+  font-size: 54px;
   font-family: "Instrument Serif", serif;
   font-weight: 400;
   margin-top: 20px;
@@ -543,14 +545,14 @@ nav {
 }
 
 .images-content h3 {
-  font-size: 36px;
+  font-size: 40px;
   font-family: "Instrument Serif", serif;
   line-height: 1.3;
   font-weight: 400;
 }
 .images-text {
   font-family: "Urbanist", sans-serif;
-  font-family: 500;
+  font-weight: 500;
   margin-top: 5px;
   font-size: 16px;
 }
@@ -791,7 +793,7 @@ nav {
   margin-bottom: 50px;
 }
 .events-title p {
-  font-size: 16px;
+  font-size: 14px;
   color: #f7662c;
   border-bottom: 1px solid #f7662c;
   display: inline-block;
@@ -1010,7 +1012,7 @@ nav {
 }
 .learning-item .icon img {
   margin-right: 115px;
-  width: 30px;
+  width: 32px;
 }
 .learning-item:last-child {
   margin-bottom: 0;
@@ -1363,7 +1365,7 @@ form {
 }
 
 .title {
-  font-size: 20px;
+  font-size: 24px;
   font-family: "Instrument Serif", serif;
   font-weight: 400;
 }
@@ -1450,7 +1452,7 @@ form {
   flex: 1;
   flex-direction: column;
   justify-content: center;
-  padding-top: 60px;
+  padding-top: 15px;
   padding-left: 40px;
   color: white;
 
@@ -1516,7 +1518,7 @@ footer {
 
 .wraper-left h2 {
   font-family: "Instrument Serif", serif;
-  font-size: 36px;
+  font-size: 40px;
   font-weight: 400;
   line-height: 1.4;
   margin-bottom: 40px;
@@ -1938,9 +1940,6 @@ footer {
     word-break: break-word;
     color: white;
   }
-  .learning-item .icon img {
-    margin-right: 0;
-  }
   .btn-participate {
     display: flex;
     width: 100%;
@@ -1957,9 +1956,6 @@ footer {
     margin-top: 20px;
   }
   /*POPUP*/
-  .popup-content {
-    height: 70%;
-  }
   .popup-container {
     display: flex;
     flex-direction: column;
@@ -2080,7 +2076,6 @@ footer {
   }
 
   .over-text {
-    font-size: 12px;
     white-space: nowrap;
   }
   .join-btn {
@@ -2186,6 +2181,7 @@ footer {
   .about-start > div:nth-child(1) {
     border-right: 1px solid rgba(255, 255, 255, 0.2);
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+
   }
   .about-start > div:nth-child(2) {
     border-bottom: 1px solid rgba(255, 255, 255, 0.2);
