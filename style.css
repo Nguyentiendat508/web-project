@@ -409,8 +409,9 @@ nav {
   max-width: 100%; 
   box-sizing: border-box;
 }
-.icon {
+.mission-icon {
   display: flex;
+  justify-content: center;
   align-items: center;
   margin-bottom: 10px;
 }
