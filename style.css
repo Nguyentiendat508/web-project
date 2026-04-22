@@ -7,6 +7,7 @@
 }
 html {
   scroll-behavior: smooth;
+
 }
 body {
   overflow-x: hidden;
@@ -27,6 +28,7 @@ header {
 header a img {
   width: 200px;
   cursor: pointer;
+  margin-left: 60px;
 }
 nav {
   display: flex;
@@ -598,7 +600,7 @@ nav {
   opacity: 0;
 }
 .library-card .overlay-orange.card {
-  background-color: rgba(247, 102, 44, 0.95);
+  background-color: rgb(247, 102, 44);
 }
 .header-section {
   display: flex;
@@ -1076,7 +1078,6 @@ nav {
 }
 .popup-title p {
   font-family: "Urbanist", sans-serif;
-  margin-top: 10px;
   line-height: 1.35;
 }
 
@@ -1091,12 +1092,12 @@ nav {
 }
 form {
   width: 100%;
-  margin-top: 10px;
+  margin-top: 20px;
 }
 .form-group {
   display: flex;
   flex-direction: column;
-  margin-top: 8px;
+  margin-top: 10px;
   color: #3882ac;
 }
 .form-group input {
@@ -1685,7 +1686,7 @@ footer {
     padding: 0 20px;
     height: 70px;
   }
-
+  
   nav .nav-item {
     display: none;
   }
@@ -1785,6 +1786,9 @@ footer {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     background: transparent;
+    padding: 0;
+    z-index: 2;
+    overflow: hidden;
   }
 
   .about-start .item {
@@ -1793,6 +1797,8 @@ footer {
     justify-content: center;
     align-items: center;
     color: white;
+    position: relative;
+    z-index: 1;
   }
   .about-start h2 {
     font-size: 90px;
@@ -1806,15 +1812,36 @@ footer {
     margin: 5px 0 0;
     font-family: "Urbanist", sans-serif;
   }
-  .about-start > div:nth-child(1) {
-    border-right: 1px solid rgba(255, 255, 255, 0.2);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  .about-start::before,
+  .about-start::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
   }
-  .about-start > div:nth-child(2) {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  /* Vertical divider */
+  .about-start::before {
+    background: linear-gradient(
+      to right,
+      transparent calc(50% - 0.5px),
+      rgba(255, 255, 255, 0.2) calc(50% - 0.5px),
+      rgba(255, 255, 255, 0.2) calc(50% + 0.5px),
+      transparent calc(50% + 0.5px)
+    );
   }
-  .about-start > div:nth-child(3) {
-    border-right: 1px solid rgba(255, 255, 255, 0.2);
+  /* Horizontal divider */
+  .about-start::after {
+    background: linear-gradient(
+      to bottom,
+      transparent calc(50% - 0.5px),
+      rgba(255, 255, 255, 0.2) calc(50% - 0.5px),
+      rgba(255, 255, 255, 0.2) calc(50% + 0.5px),
+      transparent calc(50% + 0.5px)
+    );
   }
 
   /*MISSION*/
@@ -2023,6 +2050,9 @@ footer {
     padding: 0 20px;
     height: 70px;
   }
+  header a img{
+   margin: 0;
+  }
   nav .nav-item {
     display: none;
   }
@@ -2044,7 +2074,6 @@ footer {
   .hero-banner {
     height: 700px;
   }
-
   .hero-banner-text {
     padding: 30px 20px;
   }
@@ -2156,6 +2185,9 @@ footer {
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     background: transparent;
+    padding: 0;
+    z-index: 2;
+    overflow: hidden;
   }
 
   .about-start .item {
@@ -2165,6 +2197,8 @@ footer {
     align-items: center;
     color: white;
     gap: 2px;
+    position: relative;
+    z-index: 1;
   }
   .about-start h2 {
     font-size: 70px;
@@ -2178,16 +2212,36 @@ footer {
     margin: 5px 0 0;
     font-family: "Urbanist", sans-serif;
   }
-  .about-start > div:nth-child(1) {
-    border-right: 1px solid rgba(255, 255, 255, 0.2);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
-
+  .about-start::before,
+  .about-start::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
   }
-  .about-start > div:nth-child(2) {
-    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  /* Vertical divider */
+  .about-start::before {
+    background: linear-gradient(
+      to right,
+      transparent calc(50% - 0.5px),
+      rgba(255, 255, 255, 0.2) calc(50% - 0.5px),
+      rgba(255, 255, 255, 0.2) calc(50% + 0.5px),
+      transparent calc(50% + 0.5px)
+    );
   }
-  .about-start > div:nth-child(3) {
-    border-right: 1px solid rgba(255, 255, 255, 0.2);
+  /* Horizontal divider */
+  .about-start::after {
+    background: linear-gradient(
+      to bottom,
+      transparent calc(50% - 0.5px),
+      rgba(255, 255, 255, 0.2) calc(50% - 0.5px),
+      rgba(255, 255, 255, 0.2) calc(50% + 0.5px),
+      transparent calc(50% + 0.5px)
+    );
   }
   .mission-text {
     display: block;
