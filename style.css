@@ -7,7 +7,6 @@
 }
 html {
   scroll-behavior: smooth;
-
 }
 body {
   overflow-x: hidden;
@@ -34,7 +33,6 @@ nav {
   display: flex;
   height: 100%;
   flex-wrap: nowrap;
-  
 }
 
 .nav-item {
@@ -216,7 +214,6 @@ nav {
   position: absolute;
   bottom: 0;
   left: 0;
-  padding: 20px;
   width: 100%;
   padding: 40px 60px;
   background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
@@ -229,11 +226,9 @@ nav {
   font-weight: 400;
 }
 .hero-banner-users p {
-  font-size: 16px;
-  font-size: 500;
+  font-weight: 500;
   font-family: "Urbanist", sans-serif;
   width: 250px;
-  text-align: left;
 }
 
 .hero-banner-users {
@@ -341,8 +336,7 @@ nav {
   border-bottom: 2px solid #3882ac;
   font-size: 14px;
   font-weight: 600px;
-    font-family: "Urbanist", sans-serif;
-
+  font-family: "Urbanist", sans-serif;
 }
 .about-start {
   background-color: #e6f1fb;
@@ -361,7 +355,7 @@ nav {
   font-weight: 500;
   font-family: "Urbanist", sans-serif;
 }
-.about-right{
+.about-right {
   width: 100%;
 }
 .about-image {
@@ -387,7 +381,7 @@ nav {
 .mission-container {
   width: 90%;
   margin: auto;
-} 
+}
 .mission-text {
   display: flex;
   gap: 40px;
@@ -410,8 +404,8 @@ nav {
   background-color: #fff;
   padding: 20px;
   text-align: center;
-  flex: 1 1 220px;  
-  max-width: 100%; 
+  flex: 1 1 220px;
+  max-width: 100%;
   box-sizing: border-box;
 }
 .icon {
@@ -421,7 +415,7 @@ nav {
   margin-bottom: 10px;
 }
 .cart h3 {
-  font-size: 32px; 
+  font-size: 32px;
   font-weight: 400;
   font-family: "Instrument Serif", serif;
   color: #5381a9;
@@ -558,7 +552,7 @@ nav {
   margin-top: 5px;
   font-size: 16px;
 }
-.library-text{
+.library-text {
   padding: 0;
   text-decoration: underline;
   text-underline-offset: 5px;
@@ -752,7 +746,7 @@ nav {
 .watch-btn:hover {
   color: white;
 }
-.content-text{
+.content-text {
   color: white;
   text-align: center;
   margin-top: 20px;
@@ -841,12 +835,12 @@ nav {
   height: 100%;
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.7) 0%,     
-    rgba(0, 0, 0, 0) 25%,  
-    rgba(0, 0, 0, 0) 70%,     
+    rgba(0, 0, 0, 0.7) 0%,
+    rgba(0, 0, 0, 0) 25%,
+    rgba(0, 0, 0, 0) 70%,
     var(--card-color, rgba(10, 34, 48, 0.9)) 100%
   ) !important;
-  
+
   transition: all 0.6s ease;
   z-index: 1;
 }
@@ -854,7 +848,7 @@ nav {
 .feature-card:hover {
   flex: 4;
 }
-  .feature-card::after {
+.feature-card::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -874,10 +868,10 @@ nav {
 .feature-card:hover .card-overlay {
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.5) 0%, 
-    rgba(0, 0, 0, 0) 20%, 
-    rgba(0, 0, 0, 0) 80%, 
-    var( rgba(10, 34, 48, 0.8)) 100%
+    rgba(0, 0, 0, 0.5) 0%,
+    rgba(0, 0, 0, 0) 20%,
+    rgba(0, 0, 0, 0) 80%,
+    var(rgba(10, 34, 48, 0.8)) 100%
   ) !important;
 }
 .feature-card img {
@@ -889,7 +883,7 @@ nav {
 }
 
 .feature-card:hover img {
-  filter: brightness(1.1) contrast(1.2); 
+  filter: brightness(1.1) contrast(1.2);
 }
 .card-content {
   position: relative;
@@ -1686,7 +1680,7 @@ footer {
     padding: 0 20px;
     height: 70px;
   }
-  
+
   nav .nav-item {
     display: none;
   }
@@ -1705,19 +1699,11 @@ footer {
   }
 
   /*HERO*/
-  .hero-banner-users{
-    display: flex;
-    gap: 40px;
-    justify-content: space-between;
-  }
+ 
   .hero-banner-text h1 {
     font-size: 80px;
   }
 
-  .hero-banner-users p {
-    font-size: 14px;
-    text-align: center;
-  }
 
   /*ABOUT*/
   .about {
@@ -1746,7 +1732,7 @@ footer {
     display: block;
     position: relative;
     width: 100%;
-    height: 100%;
+    height: auto;
     margin-top: 30px;
   }
   .about-right::after {
@@ -1757,7 +1743,7 @@ footer {
     background: linear-gradient(
       to top,
       rgba(10, 34, 48, 0.75) 0%,
-     rgba(10, 34, 48, 0.35) 45%,
+      rgba(10, 34, 48, 0.35) 45%,
       rgba(10, 34, 48, 0.05) 100%
     );
 
@@ -1771,7 +1757,7 @@ footer {
   }
   .about-image img {
     width: 100%;
-    height: 100%;
+    height: auto;
     object-fit: cover;
     display: block;
   }
@@ -1797,55 +1783,51 @@ footer {
     justify-content: center;
     align-items: center;
     color: white;
+    gap: 2px;
     position: relative;
     z-index: 1;
   }
+
   .about-start h2 {
-    font-size: 90px;
+    font-size: 70px;
     font-weight: 400;
     font-family: "Instrument Serif", serif;
   }
 
   .about-start p {
-    font-size: 20px;
+    font-size: 16px;
     font-weight: 500;
-    margin: 5px 0 0;
     font-family: "Urbanist", sans-serif;
+    max-width: 120px;
+    text-align: center;
   }
   .about-start::before,
   .about-start::after {
     content: "";
     position: absolute;
-    top: 0;
     left: 0;
-    width: 100%;
-    height: 100%;
+    top: 0;
     pointer-events: none;
     z-index: 2;
   }
-  /* Vertical divider */
+
   .about-start::before {
-    background: linear-gradient(
-      to right,
-      transparent calc(50% - 0.5px),
-      rgba(255, 255, 255, 0.2) calc(50% - 0.5px),
-      rgba(255, 255, 255, 0.2) calc(50% + 0.5px),
-      transparent calc(50% + 0.5px)
-    );
+    width: 1px;
+    height: 100%;
+    left: 50%;
+    transform: translateX(-0.5px);
+    background: rgba(255, 255, 255, 0.2);
   }
-  /* Horizontal divider */
   .about-start::after {
-    background: linear-gradient(
-      to bottom,
-      transparent calc(50% - 0.5px),
-      rgba(255, 255, 255, 0.2) calc(50% - 0.5px),
-      rgba(255, 255, 255, 0.2) calc(50% + 0.5px),
-      transparent calc(50% + 0.5px)
-    );
+    width: 100%;
+    height: 1px;
+    top: 50%;
+    transform: translateY(-0.5px);
+    background: rgba(255, 255, 255, 0.2);
   }
 
   /*MISSION*/
-  .mission-text{
+  .mission-text {
     display: flex;
     justify-content: space-between;
   }
@@ -1853,7 +1835,6 @@ footer {
     display: flex;
     justify-content: space-between;
     width: 100%;
-
   }
   .mission-item {
     display: grid;
@@ -1903,14 +1884,14 @@ footer {
     right: 0;
     bottom: 0;
     background: linear-gradient(
-        to top,
-        rgba(10, 34, 48, 0.95) 0%,   
-        rgba(10, 34, 48, 0.6) 40%,   
-        transparent 100%            
+      to top,
+      rgba(10, 34, 48, 0.95) 0%,
+      rgba(10, 34, 48, 0.6) 40%,
+      transparent 100%
     );
     z-index: 1;
     pointer-events: none;
-}
+  }
   .feature-card:hover {
     flex: none !important;
     width: 100% !important;
@@ -2050,8 +2031,8 @@ footer {
     padding: 0 20px;
     height: 70px;
   }
-  header a img{
-   margin: 0;
+  header a img {
+    margin: 0;
   }
   nav .nav-item {
     display: none;
@@ -2079,33 +2060,49 @@ footer {
   }
 
   .hero-banner-text h1 {
-    font-size: 70px;
+    font-size: 80px;
     line-height: 1.2;
     margin-bottom: 120px;
+    font-weight: 400;
+    font-family: "Instrument Serif", serif;
   }
 
   .hero-banner-users {
     display: flex;
     flex-wrap: wrap;
-    gap: 10px;
+    gap: 12px;
+    align-items: flex-start;
   }
-  .hero-banner-users > p {
+  .banner-description {
     order: 1;
-    flex: 1;
+    flex: 1 1 0;
     font-size: 14px;
     color: white;
-    max-width: 150px;
     text-align: left;
+    line-height: 1.3;
+    max-width: 250px;
+    margin-top: 10px;
   }
   .hero-banner-avatars {
     order: 2;
     display: flex;
-    align-items: center;
-    margin-right: -60px;
+    flex-direction: column;
+    align-items: flex-end;
+    flex: 0 0 auto;
+    margin-left: auto;
+    margin-right: 0;
+    margin-top: 0;
   }
 
   .over-text {
-    white-space: nowrap;
+    display: block;
+    max-width: 160px;
+    white-space: normal;
+    margin-top: 6px;
+    font-size: 14px;
+    line-height: 1.2;
+    text-align: right;
+    align-self: flex-end;
   }
   .join-btn {
     order: 3;
@@ -2113,9 +2110,11 @@ footer {
     height: 55px;
   }
 
-  .join-btn a {
-    width: 100%;
-    justify-content: center;
+  .banner-images img {
+    width: 24px;
+    height: 24px;
+    margin-left: -10px;
+    border-width: 2px;
   }
 
   /* about */
@@ -2129,7 +2128,7 @@ footer {
   }
 
   .about-left h1 {
-    font-size: 32px;
+    font-size: 40px;
   }
 
   .about-start {
@@ -2137,15 +2136,12 @@ footer {
     padding: 20px;
     z-index: 2;
   }
-  .about-start h2 {
-    font-size: 40px;
-  }
 
   .about-right {
     display: block;
     position: relative;
     width: 100%;
-    height: 100%;
+    height: auto;
     margin-top: 30px;
   }
   .about-right::after {
@@ -2154,11 +2150,11 @@ footer {
     inset: 0;
 
     background: linear-gradient(
-      to top,
-      rgba(10, 34, 48, 0.75) 0%,
-      rgba(10, 34, 48, 0.35) 45%,
-      rgba(10, 34, 48, 0.05) 100%
-    );
+  to top,
+  #0E242C 0%,
+  rgba(14, 36, 44, 0.5) 40%,
+  rgba(14, 36, 44, 0) 100%
+);
 
     z-index: 1;
   }
@@ -2170,7 +2166,7 @@ footer {
   }
   .about-image img {
     width: 100%;
-    height: 100%;
+    height: auto;
     object-fit: cover;
     display: block;
   }
@@ -2200,8 +2196,9 @@ footer {
     position: relative;
     z-index: 1;
   }
+
   .about-start h2 {
-    font-size: 70px;
+    font-size: 80px;
     font-weight: 400;
     font-family: "Instrument Serif", serif;
   }
@@ -2209,39 +2206,33 @@ footer {
   .about-start p {
     font-size: 16px;
     font-weight: 500;
-    margin: 5px 0 0;
     font-family: "Urbanist", sans-serif;
+    max-width: 120px;
+    text-align: center;
   }
   .about-start::before,
   .about-start::after {
     content: "";
     position: absolute;
-    top: 0;
     left: 0;
-    width: 100%;
-    height: 100%;
+    top: 0;
     pointer-events: none;
     z-index: 2;
   }
-  /* Vertical divider */
+
   .about-start::before {
-    background: linear-gradient(
-      to right,
-      transparent calc(50% - 0.5px),
-      rgba(255, 255, 255, 0.2) calc(50% - 0.5px),
-      rgba(255, 255, 255, 0.2) calc(50% + 0.5px),
-      transparent calc(50% + 0.5px)
-    );
+    width: 1px;
+    height: 100%;
+    left: 50%;
+    transform: translateX(-0.5px);
+    background: rgba(255, 255, 255, 0.221);
   }
-  /* Horizontal divider */
   .about-start::after {
-    background: linear-gradient(
-      to bottom,
-      transparent calc(50% - 0.5px),
-      rgba(255, 255, 255, 0.2) calc(50% - 0.5px),
-      rgba(255, 255, 255, 0.2) calc(50% + 0.5px),
-      transparent calc(50% + 0.5px)
-    );
+    width: 100%;
+    height: 1px;
+    top: 50%;
+    transform: translateY(-0.5px);
+    background: rgba(255, 255, 255, 0.2);
   }
   .mission-text {
     display: block;
@@ -2251,7 +2242,7 @@ footer {
   }
   .mission-list p {
     width: 100%;
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .mission-item {
@@ -2262,27 +2253,27 @@ footer {
     overflow-x: auto;
     gap: 20px;
   }
-  .library{
+  .library {
     padding-left: 20px;
   }
   .library-card {
     flex: 0 0 auto;
     width: 100%;
   }
-  .bg-image{
+  .bg-image {
     width: 100%;
   }
   .library-prev,
   .library-next {
     display: none !important;
   }
-  .card{
+  .card {
     padding: 20px 0;
   }
-  .library-text{
+  .library-text {
     display: block;
   }
-  .line{
+  .line {
     margin-left: 20px;
   }
   .header-section {
@@ -2316,10 +2307,14 @@ footer {
     flex-direction: column;
     margin-top: 20px;
   }
-
-  .events-title h2 {
-    font-size: 24px;
+  .events-title{
+    text-align: start;
+    padding: 0 20px;
   }
+  .events-title h2 {
+    font-size: 40px;
+  }
+
   .gallery-container {
     flex-direction: column;
     height: auto;
@@ -2337,7 +2332,7 @@ footer {
     border-radius: 0;
     display: block;
     overflow: hidden;
-     height: 530px;
+    height: 530px;
   }
   .feature-card::after {
     content: "";
@@ -2347,14 +2342,14 @@ footer {
     right: 0;
     bottom: 0;
     background: linear-gradient(
-        to top,
-        rgba(10, 34, 48, 0.95) 0%,  
-        rgba(10, 34, 48, 0.6) 40%,  
-        transparent 100%         
+      to top,
+      rgba(10, 34, 48, 0.95) 0%,
+      rgba(10, 34, 48, 0.6) 40%,
+      transparent 100%
     );
     z-index: 1;
     pointer-events: none;
-}
+  }
   .card-content {
     position: relative;
     z-index: 2;
@@ -2363,26 +2358,24 @@ footer {
     display: flex;
     flex-direction: column;
   }
-  
+
   .content-title {
-    font-size: 35px;
+    font-size: 40px;
     color: white;
     margin-bottom: 15px;
   }
   .feature-card:hover {
-    flex: none !important; 
-    width: 100% !important; 
-   
+    flex: none !important;
+    width: 100% !important;
   }
   .feature-card:hover .content-title {
-    font-size: 35px !important; 
+    font-size: 35px !important;
   }
   .feature-card:hover .subtitle {
     transform: translateY(0) !important;
   }
   .subtitle {
     font-size: 16px;
-    font-family: Unba;
     color: rgba(255, 255, 255, 0.9);
     margin: 10px 0 20px 0;
     transform: none;
@@ -2408,7 +2401,7 @@ footer {
     flex: 1;
     min-width: 0;
   }
-   .learning-item p {
+  .learning-item p {
     color: white;
   }
   .learning-item .icon {
@@ -2432,8 +2425,9 @@ footer {
     visibility: visible;
     font-family: "Urbanist", sans-serif;
     font-weight: 600;
+    font-size: 14px;
   }
-  .content-text{
+  .content-text {
     display: block;
   }
   .view-text {
@@ -2531,13 +2525,13 @@ footer {
   .time {
     display: block;
     margin-bottom: 10px;
-    font-size: 15px;
+    font-size: 16px;
     max-width: 150px;
   }
 
   .title {
     display: block;
-    font-size: 22px;
+    font-size: 20px;
     margin-bottom: 5px;
     line-height: 1.2;
     padding-right: 40%;
@@ -2549,7 +2543,7 @@ footer {
     bottom: 25px;
     width: 45%;
     text-align: right;
-    font-size: 12px;
+    font-size: 14px;
     line-height: 1.3;
   }
   .morning-header,
@@ -2559,20 +2553,22 @@ footer {
 
   .morning-header h2,
   .evening-header h2 {
-    font-size: 26px;
+    font-size: 28px;
   }
   .support {
     flex-direction: column;
     gap: 20px;
   }
-
+  .support h2{
+    font-size: 32px;
+  }
   .partner-btn {
     display: none;
   }
 
   .ties-start {
     display: grid;
-   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   }
 
   .sponsorship {
