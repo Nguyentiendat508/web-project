@@ -16,7 +16,7 @@ header {
   height: 80px;
   display: flex;
   justify-content: space-between;
-  font-family: "Inter", sans-serif;
+  font-family: "Urbanist", sans-serif;
   border-bottom: 1px solid #eee;
   position: fixed;
   top: 0;
@@ -25,7 +25,7 @@ header {
   background: #fff;
 }
 header a img {
-  width: 200px;
+  width: 240px;
   cursor: pointer;
   margin-left: 60px;
 }
@@ -149,7 +149,7 @@ nav {
   padding: 15px 20px;
 }
 .donate-btn {
-  background-color: #f26522;
+  background-color :#f26522;
   text-align: center;
   border-radius: 4px;
   font-weight: bold;
@@ -160,50 +160,6 @@ nav {
   color: white;
   cursor: pointer;
 }
-.screen-menu {
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100vh;
-  background: #0e242d;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: column;
-  transform: translateY(-100%);
-  transition: 0.4s ease;
-  z-index: 999;
-}
-.screen-menu.active {
-  transform: translateY(0);
-}
-
-.close-btn {
-  position: absolute;
-  top: 20px;
-  right: 30px;
-  font-size: 32px;
-  cursor: pointer;
-}
-.screen-menu ul {
-  list-style: none;
-  text-align: center;
-}
-
-.screen-menu li {
-  font-size: 30px;
-  margin: 20px 0;
-  color: white;
-  cursor: pointer;
-  transition: 0.3s;
-}
-
-.screen-menu li:hover {
-  color: #f7662c;
-  transform: scale(1.1);
-}
-
 .hero-banner img {
   width: 100%;
   height: 100%;
@@ -313,9 +269,8 @@ nav {
   scroll-margin-top: 100px;
 }
 .about-left {
-  width: 100%;
-  max-width: 100%;
-  padding: 0 clamp(320px, 34vw, 440px) 0 80px;
+  padding: 0 60px;
+  max-width: 1200px;
 }
 .about-left h1 {
   margin-top: 20px;
@@ -323,6 +278,8 @@ nav {
   font-family: "Instrument Serif", serif;
   font-weight: 400;
   line-height: 1.4;
+  width: 100%;
+  max-width: 600px;
 }
 .about-left p {
   margin-top: 20px;
@@ -335,14 +292,14 @@ nav {
   color: #3882ac;
   border-bottom: 2px solid #3882ac;
   font-size: 14px;
-  font-weight: 600px;
+  font-weight: 600;
   font-family: "Urbanist", sans-serif;
 }
 .about-start {
   background-color: #e6f1fb;
   display: flex;
   margin-top: 50px;
-  padding: 40px 80px;
+  padding: 40px 60px;
   gap: clamp(20px, 7vw, 150px);
 }
 .about-start h2 {
@@ -376,11 +333,10 @@ nav {
 .mission {
   background-color: #e6f1fb;
   width: 100%;
-  padding: 80px 0;
+  padding: 60px 0 60px 0;
 }
 .mission-container {
-  width: 90%;
-  margin: auto;
+  padding: 0 60px;
 }
 .mission-text {
   display: flex;
@@ -462,7 +418,7 @@ nav {
   right: 20px;
 }
 .library {
-  padding-left: 80px;
+  padding-left: 60px;
 }
 .library-start h3 {
   font-size: 54px;
@@ -846,7 +802,7 @@ nav {
 }
 
 .feature-card:hover {
-  flex: 4;
+  flex: 3;
 }
 .feature-card::after {
   content: "";
@@ -1177,7 +1133,6 @@ form {
   margin-top: 10px;
   font-family: "Urbanist", sans-serif;
 }
-/* nút đóng */
 .close {
   position: absolute;
   top: 10px;
@@ -1188,7 +1143,7 @@ form {
 
 .leadership-container {
   width: 100%;
-  padding-left: 80px;
+  padding-left: 60px;
 }
 
 .leadership {
@@ -1300,7 +1255,7 @@ form {
 .schedule-container {
   margin-top: 50px;
   background-color: #e6f1fb;
-  padding: 80px;
+  padding: 60px;
 }
 .morning {
   display: grid;
@@ -1699,11 +1654,10 @@ footer {
   }
 
   /*HERO*/
- 
+
   .hero-banner-text h1 {
     font-size: 80px;
   }
-
 
   /*ABOUT*/
   .about {
@@ -1717,6 +1671,7 @@ footer {
 
   .about-left h1 {
     font-size: 32px;
+    max-width: 100%;
   }
 
   .about-start {
@@ -2113,7 +2068,7 @@ footer {
   .banner-images img {
     width: 24px;
     height: 24px;
-    margin-left: -10px;
+    margin-left: -5px;
     border-width: 2px;
   }
 
@@ -2129,6 +2084,7 @@ footer {
 
   .about-left h1 {
     font-size: 40px;
+    max-width: 100%;
   }
 
   .about-start {
@@ -2150,11 +2106,11 @@ footer {
     inset: 0;
 
     background: linear-gradient(
-  to top,
-  #0E242C 0%,
-  rgba(14, 36, 44, 0.5) 40%,
-  rgba(14, 36, 44, 0) 100%
-);
+      to top,
+      #0e242c 0%,
+      rgba(14, 36, 44, 0.5) 40%,
+      rgba(14, 36, 44, 0) 100%
+    );
 
     z-index: 1;
   }
@@ -2234,6 +2190,9 @@ footer {
     transform: translateY(-0.5px);
     background: rgba(255, 255, 255, 0.2);
   }
+  .mission-container{
+    padding: 0 20px;
+  }
   .mission-text {
     display: block;
   }
@@ -2307,7 +2266,7 @@ footer {
     flex-direction: column;
     margin-top: 20px;
   }
-  .events-title{
+  .events-title {
     text-align: start;
     padding: 0 20px;
   }
@@ -2559,7 +2518,7 @@ footer {
     flex-direction: column;
     gap: 20px;
   }
-  .support h2{
+  .support h2 {
     font-size: 32px;
   }
   .partner-btn {
