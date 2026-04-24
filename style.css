@@ -962,6 +962,13 @@ nav {
   gap: 10px;
   margin-bottom: 15px;
 }
+.icon1 {
+  display: block;
+}
+
+.icon2 {
+  display: none;
+}
 .learning-item .icon img {
   margin-right: 115px;
   width: 32px;
@@ -2368,7 +2375,13 @@ footer {
     max-width: 180px;
     justify-content: flex-start;
   }
+  .icon1 {
+    display: none;
+  }
 
+  .icon2 {
+    display: block;
+  }
   .info-item p {
     font-size: 13px;
     line-height: 1.4;
